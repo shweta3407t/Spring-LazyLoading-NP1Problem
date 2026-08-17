@@ -96,7 +96,7 @@ public class StudentService {
 
 
     @Transactional
-    public  List<Student> studentList(){
+    public  List<Student> getAllStudent(){
         return  studentRepository.getAllStudent();
     }
 
